@@ -185,7 +185,7 @@ def parse_pe(data):
             end = max(end, s["offset"] + s["size"])
     end = min(end, len(data))
     sec_off_, sec_len = dirs[DIR_SECURITY]
-    return {
+    result = {
         "header": header,
         "sections": sections,
         "segments": [],
@@ -203,4 +203,5 @@ def parse_pe(data):
         "entry_section_flags": entry_section["flags"] if entry_section else None,
         "dll_characteristics": dllchars,
         "warnings": warnings,
-              }
+    }
+    return result
