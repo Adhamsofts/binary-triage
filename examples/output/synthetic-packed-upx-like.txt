@@ -1,0 +1,67 @@
+binary-triage 0.1.0  (static analysis only, sample never executed)
+========================================================================
+File     : /tmp/samples/packed-upx-like.elf
+Size     : 4771 bytes
+SHA-256  : 454e54d1d70e1547297628d683602e709e527f4d633f9de5fb195ec051b3e646
+MD5      : 4a2a355b83f9ba5aab50f552efbe1a65
+
+VERDICT  : PACKED
+           ELF 64-bit x86-64 looks packed or protected.
+  ! Packer or protector signature found: UPX
+  ! No section header table; typical of packed or hand-crafted ELF files
+  - 59 bytes of trailing data after the image (entropy 4.33)
+  - compiler toolchain or runtime marker: GCC
+  ! Parser note: no section header table (stripped by a packer or hand-built binary)
+
+HEADER
+  Format      : ELF, 64-bit, little endian
+  Machine     : x86-64
+  Type        : DYN (shared object / PIE)
+  OS / ABI    : UNIX System V
+  Entry point : 0x401000
+  Hint        : Interpreter: /lib64/ld-linux-x86-64.so.2
+  Hint        : glibc dynamic linking
+  Signature   : GCC (compiler)
+  Signature   : UPX (packer)
+
+SECTIONS (0)
+  name                     size flags   entropy  notes
+
+SEGMENTS (3)
+  PT_INTERP          offset=0xe8     filesz=28       flags=R   
+  PT_LOAD            offset=0x0      filesz=4712     flags=RX  
+  PT_GNU_STACK       offset=0x0      filesz=0        flags=RW  
+
+IMPORTS: 0   EXPORTS: 0
+
+CAPABILITIES BY RISK CATEGORY
+  none of the listed API categories are imported
+
+INDICATORS FOUND IN STRINGS
+  Unix paths     /lib64/ld-linux-x86-64.so.2
+
+STRINGS: 20 found (min length 6)
+  0x0000e8 ascii   /lib64/ld-linux-x86-64.so.2
+  0x0004e3 ascii   1'RSEF
+  0x000817 ascii   ,3Z}+U
+  0x000a85 ascii   l*civaH
+  0x000b7d ascii   L.JN.rH^
+  0x001074 ascii   k_Df&N
+  0x001107 ascii   jhello world
+  0x00117e ascii   printf
+  0x00118a ascii   libc.so.6
+  0x0011b8 ascii   GCC: (Debian 12.2.0-14) 12.2.0
+  0x001211 ascii   .interp
+  0x00121f ascii   .rodata
+  0x001227 ascii   .dynsym
+  0x00122f ascii   .dynstr
+  0x001237 ascii   .dynamic
+  0x001240 ascii   .comment
+  0x001249 ascii   .symtab
+  0x001251 ascii   .strtab
+  0x001259 ascii   .shstrtab
+  0x001268 ascii   $Info: This file is packed with the UPX executable packer $
+
+OVERLAY / TRAILING DATA: 59 bytes at offset 0x1268, entropy 4.33
+
+Static analysis only. The sample was read as bytes and never executed, loaded or disassembled. Findings are heuristics, not proof of malicious or benign behaviour.
