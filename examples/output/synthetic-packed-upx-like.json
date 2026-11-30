@@ -1,0 +1,235 @@
+{
+  "tool": {
+    "name": "binary-triage",
+    "version": "0.1.0"
+  },
+  "file": {
+    "path": "/tmp/samples/packed-upx-like.elf",
+    "name": "packed-upx-like.elf",
+    "size": 4771,
+    "sha256": "454e54d1d70e1547297628d683602e709e527f4d633f9de5fb195ec051b3e646",
+    "md5": "4a2a355b83f9ba5aab50f552efbe1a65"
+  },
+  "format": "ELF",
+  "header": {
+    "format": "ELF",
+    "class": "64-bit",
+    "endianness": "little",
+    "machine": "x86-64",
+    "type": "DYN (shared object / PIE)",
+    "os_abi": "UNIX System V",
+    "entry_point": 4198400
+  },
+  "sections": [],
+  "segments": [
+    {
+      "type": "PT_INTERP",
+      "offset": 232,
+      "vaddr": 4194536,
+      "file_size": 28,
+      "mem_size": 28,
+      "flags": "R",
+      "wx": false
+    },
+    {
+      "type": "PT_LOAD",
+      "offset": 0,
+      "vaddr": 4194304,
+      "file_size": 4712,
+      "mem_size": 4712,
+      "flags": "RX",
+      "wx": false
+    },
+    {
+      "type": "PT_GNU_STACK",
+      "offset": 0,
+      "vaddr": 4194304,
+      "file_size": 0,
+      "mem_size": 0,
+      "flags": "RW",
+      "wx": false
+    }
+  ],
+  "imports": [],
+  "exports": [],
+  "needed_libraries": [],
+  "risk": {},
+  "compiler_hints": [
+    "Interpreter: /lib64/ld-linux-x86-64.so.2",
+    "glibc dynamic linking"
+  ],
+  "signatures": [
+    {
+      "name": "GCC",
+      "kind": "compiler",
+      "offset": 4536
+    },
+    {
+      "name": "UPX",
+      "kind": "packer",
+      "offset": 4719
+    }
+  ],
+  "strings": {
+    "min_length": 6,
+    "total": 20,
+    "truncated": false,
+    "shown": [
+      {
+        "offset": 232,
+        "encoding": "ascii",
+        "value": "/lib64/ld-linux-x86-64.so.2"
+      },
+      {
+        "offset": 1251,
+        "encoding": "ascii",
+        "value": "1'RSEF"
+      },
+      {
+        "offset": 2071,
+        "encoding": "ascii",
+        "value": ",3Z}+U"
+      },
+      {
+        "offset": 2693,
+        "encoding": "ascii",
+        "value": "l*civaH"
+      },
+      {
+        "offset": 2941,
+        "encoding": "ascii",
+        "value": "L.JN.rH^"
+      },
+      {
+        "offset": 4212,
+        "encoding": "ascii",
+        "value": "k_Df&N"
+      },
+      {
+        "offset": 4359,
+        "encoding": "ascii",
+        "value": "jhello world"
+      },
+      {
+        "offset": 4478,
+        "encoding": "ascii",
+        "value": "printf"
+      },
+      {
+        "offset": 4490,
+        "encoding": "ascii",
+        "value": "libc.so.6"
+      },
+      {
+        "offset": 4536,
+        "encoding": "ascii",
+        "value": "GCC: (Debian 12.2.0-14) 12.2.0"
+      },
+      {
+        "offset": 4625,
+        "encoding": "ascii",
+        "value": ".interp"
+      },
+      {
+        "offset": 4639,
+        "encoding": "ascii",
+        "value": ".rodata"
+      },
+      {
+        "offset": 4647,
+        "encoding": "ascii",
+        "value": ".dynsym"
+      },
+      {
+        "offset": 4655,
+        "encoding": "ascii",
+        "value": ".dynstr"
+      },
+      {
+        "offset": 4663,
+        "encoding": "ascii",
+        "value": ".dynamic"
+      },
+      {
+        "offset": 4672,
+        "encoding": "ascii",
+        "value": ".comment"
+      },
+      {
+        "offset": 4681,
+        "encoding": "ascii",
+        "value": ".symtab"
+      },
+      {
+        "offset": 4689,
+        "encoding": "ascii",
+        "value": ".strtab"
+      },
+      {
+        "offset": 4697,
+        "encoding": "ascii",
+        "value": ".shstrtab"
+      },
+      {
+        "offset": 4712,
+        "encoding": "ascii",
+        "value": "$Info: This file is packed with the UPX executable packer $"
+      }
+    ]
+  },
+  "indicators": {
+    "urls": [],
+    "ip_addresses": [],
+    "emails": [],
+    "windows_paths": [],
+    "unix_paths": [
+      "/lib64/ld-linux-x86-64.so.2"
+    ],
+    "registry_keys": [],
+    "flags": []
+  },
+  "overlay": {
+    "offset": 4712,
+    "size": 59,
+    "entropy": 4.325,
+    "magic": null,
+    "is_signature": false,
+    "preview_hex": "24496e666f3a20546869732066696c65"
+  },
+  "stripped": false,
+  "has_section_headers": false,
+  "exec_stack": false,
+  "entry_section": null,
+  "entry_section_flags": null,
+  "warnings": [
+    "no section header table (stripped by a packer or hand-built binary)"
+  ],
+  "verdict": {
+    "label": "packed",
+    "score": 1,
+    "summary": "ELF 64-bit x86-64 looks packed or protected.",
+    "reasons": [
+      {
+        "level": "warn",
+        "text": "Packer or protector signature found: UPX"
+      },
+      {
+        "level": "warn",
+        "text": "No section header table; typical of packed or hand-crafted ELF files"
+      },
+      {
+        "level": "info",
+        "text": "59 bytes of trailing data after the image (entropy 4.33)"
+      },
+      {
+        "level": "info",
+        "text": "compiler toolchain or runtime marker: GCC"
+      },
+      {
+        "level": "warn",
+        "text": "Parser note: no section header table (stripped by a packer or hand-built binary)"
+      }
+    ],
+    "note": "Heuristic triage from static structure only. It is not a malware verdict."
+  }
+}
