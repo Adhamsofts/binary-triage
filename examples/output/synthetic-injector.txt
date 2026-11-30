@@ -1,0 +1,73 @@
+binary-triage 0.1.0  (static analysis only, sample never executed)
+========================================================================
+File     : /tmp/samples/injector.exe
+Size     : 7168 bytes
+SHA-256  : ef152f49f087b9ebbb7d29829827fc3a7a2256bc807a9f7d503a883f9787467b
+MD5      : c17fe766a9a695b832f200e647d9baf5
+
+VERDICT  : SUSPICIOUS
+           PE PE32 (32-bit) x86 has structure or capabilities that need a closer look.
+  ! Writable and executable section(s): .text
+  ! Imports allocate memory in another process, write to it and start execution there (classic injection pattern)
+  ! Combines process/memory manipulation, network and crypto APIs
+  ! Contains an autostart registry key (Run, Winlogon or IFEO path)
+  ! 4096 bytes of high-entropy trailing data (entropy 7.95): possible embedded payload
+
+HEADER
+  Format      : PE, PE32 (32-bit), little endian
+  Machine     : x86
+  Type        : EXE
+  OS / ABI    : Windows
+  Subsystem   : Windows console
+  Entry point : 0x1000 (in .text)
+  Timestamp   : 2023-11-14 22:13:20 UTC (can be forged)
+  Hint        : Linker version 14.0
+  Hint        : no debug directory
+
+SECTIONS (3)
+  name                     size flags   entropy  notes
+  .text                     512 RWX       0.732  WRITABLE+EXECUTABLE
+  .rdata                   1024 R         2.883  
+  .data                     512 RW        0.431  
+
+IMPORTS: 15   EXPORTS: 0
+  Libraries: ADVAPI32.dll, KERNEL32.dll, WS2_32.dll
+
+CAPABILITIES BY RISK CATEGORY
+  Registry (1)                       RegSetValueExA
+  Anti-debug and timing (1)          IsDebuggerPresent
+  Network (5)                        WSAStartup, connect, recv, send, socket
+  Process and memory manipulation (6) CreateRemoteThread, GetProcAddress, LoadLibraryA, OpenProcess, VirtualAllocEx, WriteProcessMemory
+  Crypto (1)                         CryptEncrypt
+
+INDICATORS FOUND IN STRINGS
+  URLs           http://updates.example.test/gate.php
+  IP addresses   3.0.113.50
+  Windows paths  C:\Users\Public\svc.exe
+  Registry keys  SOFTWARE\Microsoft\Windows\CurrentVersion\Run
+
+STRINGS: 29 found (min length 6)
+  0x0001a0 ascii   .rdata
+  0x0001c7 ascii   @.data
+  0x000676 ascii   OpenProcess
+  0x000684 ascii   VirtualAllocEx
+  0x000696 ascii   WriteProcessMemory
+  0x0006ac ascii   CreateRemoteThread
+  0x0006c2 ascii   LoadLibraryA
+  0x0006d2 ascii   GetProcAddress
+  0x0006e4 ascii   IsDebuggerPresent
+  0x0006f8 ascii   ExitProcess
+  0x000704 ascii   KERNEL32.dll
+  0x00072b ascii   WSAStartup
+  0x000738 ascii   socket
+  0x000742 ascii   connect
+  0x00075a ascii   WS2_32.dll
+  0x000773 ascii   RegSetValueExA
+  0x000784 ascii   CryptEncrypt
+  0x000792 ascii   ADVAPI32.dll
+  0x00079f ascii   http://updates.example.test/gate.php
+  0x0007c4 ascii   3.0.113.50
+
+OVERLAY / TRAILING DATA: 4096 bytes at offset 0xc00, entropy 7.95
+
+Static analysis only. The sample was read as bytes and never executed, loaded or disassembled. Findings are heuristics, not proof of malicious or benign behaviour.
