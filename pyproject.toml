@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "binary-triage"
+version = "0.1.0"
+description = "Static, non-executing triage of ELF and PE binaries: headers, entropy, imports by risk, strings, packers, overlay. Dependency-free."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+binary-triage = "binary_triage.cli:main"
+
+[tool.setuptools]
+packages = ["binary_triage"]
