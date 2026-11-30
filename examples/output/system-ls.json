@@ -1,0 +1,1521 @@
+{
+  "tool": {
+    "name": "binary-triage",
+    "version": "0.1.0"
+  },
+  "file": {
+    "path": "/bin/ls",
+    "name": "ls",
+    "size": 138216,
+    "sha256": "f32928d242847a04a474f71e23e65e6e35414cd7fc2cf29aaba12e6b39a26442",
+    "md5": "95f5b7f398fe64a91da476b136356981"
+  },
+  "format": "ELF",
+  "header": {
+    "format": "ELF",
+    "class": "64-bit",
+    "endianness": "little",
+    "machine": "x86-64",
+    "type": "DYN (shared object / PIE)",
+    "os_abi": "UNIX System V",
+    "entry_point": 27296
+  },
+  "sections": [
+    {
+      "index": 0,
+      "name": "",
+      "type": "NULL",
+      "address": 0,
+      "offset": 0,
+      "size": 0,
+      "flags": "",
+      "entropy": null,
+      "wx": false
+    },
+    {
+      "index": 1,
+      "name": ".interp",
+      "type": "PROGBITS",
+      "address": 792,
+      "offset": 792,
+      "size": 28,
+      "flags": "A",
+      "entropy": 3.941,
+      "wx": false
+    },
+    {
+      "index": 2,
+      "name": ".note.gnu.property",
+      "type": "NOTE",
+      "address": 824,
+      "offset": 824,
+      "size": 48,
+      "flags": "A",
+      "entropy": 1.935,
+      "wx": false
+    },
+    {
+      "index": 3,
+      "name": ".note.gnu.build-id",
+      "type": "NOTE",
+      "address": 872,
+      "offset": 872,
+      "size": 36,
+      "flags": "A",
+      "entropy": 4.192,
+      "wx": false
+    },
+    {
+      "index": 4,
+      "name": ".note.ABI-tag",
+      "type": "NOTE",
+      "address": 908,
+      "offset": 908,
+      "size": 32,
+      "flags": "A",
+      "entropy": 1.561,
+      "wx": false
+    },
+    {
+      "index": 5,
+      "name": ".gnu.hash",
+      "type": "0x6ffffff6",
+      "address": 944,
+      "offset": 944,
+      "size": 76,
+      "flags": "A",
+      "entropy": 4.85,
+      "wx": false
+    },
+    {
+      "index": 6,
+      "name": ".dynsym",
+      "type": "DYNSYM",
+      "address": 1024,
+      "offset": 1024,
+      "size": 2952,
+      "flags": "A",
+      "entropy": 1.178,
+      "wx": false
+    },
+    {
+      "index": 7,
+      "name": ".dynstr",
+      "type": "STRTAB",
+      "address": 3976,
+      "offset": 3976,
+      "size": 1446,
+      "flags": "A",
+      "entropy": 4.707,
+      "wx": false
+    },
+    {
+      "index": 8,
+      "name": ".gnu.version",
+      "type": "0x6fffffff",
+      "address": 5422,
+      "offset": 5422,
+      "size": 246,
+      "flags": "A",
+      "entropy": 1.723,
+      "wx": false
+    },
+    {
+      "index": 9,
+      "name": ".gnu.version_r",
+      "type": "0x6ffffffe",
+      "address": 5672,
+      "offset": 5672,
+      "size": 192,
+      "flags": "A",
+      "entropy": 3.205,
+      "wx": false
+    },
+    {
+      "index": 10,
+      "name": ".rela.dyn",
+      "type": "RELA",
+      "address": 5864,
+      "offset": 5864,
+      "size": 5136,
+      "flags": "A",
+      "entropy": 2.298,
+      "wx": false
+    },
+    {
+      "index": 11,
+      "name": ".rela.plt",
+      "type": "RELA",
+      "address": 11000,
+      "offset": 11000,
+      "size": 2400,
+      "flags": "A",
+      "entropy": 1.745,
+      "wx": false
+    },
+    {
+      "index": 12,
+      "name": ".init",
+      "type": "PROGBITS",
+      "address": 16384,
+      "offset": 16384,
+      "size": 27,
+      "flags": "AX",
+      "entropy": 4.31,
+      "wx": false
+    },
+    {
+      "index": 13,
+      "name": ".plt",
+      "type": "PROGBITS",
+      "address": 16416,
+      "offset": 16416,
+      "size": 1616,
+      "flags": "AX",
+      "entropy": 4.314,
+      "wx": false
+    },
+    {
+      "index": 14,
+      "name": ".plt.got",
+      "type": "PROGBITS",
+      "address": 18032,
+      "offset": 18032,
+      "size": 48,
+      "flags": "AX",
+      "entropy": 3.677,
+      "wx": false
+    },
+    {
+      "index": 15,
+      "name": ".plt.sec",
+      "type": "PROGBITS",
+      "address": 18080,
+      "offset": 18080,
+      "size": 1600,
+      "flags": "AX",
+      "entropy": 3.988,
+      "wx": false
+    },
+    {
+      "index": 16,
+      "name": ".text",
+      "type": "PROGBITS",
+      "address": 19680,
+      "offset": 19680,
+      "size": 74658,
+      "flags": "AX",
+      "entropy": 6.272,
+      "wx": false
+    },
+    {
+      "index": 17,
+      "name": ".fini",
+      "type": "PROGBITS",
+      "address": 94340,
+      "offset": 94340,
+      "size": 13,
+      "flags": "AX",
+      "entropy": 3.239,
+      "wx": false
+    },
+    {
+      "index": 18,
+      "name": ".rodata",
+      "type": "PROGBITS",
+      "address": 98304,
+      "offset": 98304,
+      "size": 19916,
+      "flags": "A",
+      "entropy": 5.388,
+      "wx": false
+    },
+    {
+      "index": 19,
+      "name": ".eh_frame_hdr",
+      "type": "PROGBITS",
+      "address": 118220,
+      "offset": 118220,
+      "size": 1388,
+      "flags": "A",
+      "entropy": 5.107,
+      "wx": false
+    },
+    {
+      "index": 20,
+      "name": ".eh_frame",
+      "type": "PROGBITS",
+      "address": 119608,
+      "offset": 119608,
+      "size": 8480,
+      "flags": "A",
+      "entropy": 5.12,
+      "wx": false
+    },
+    {
+      "index": 21,
+      "name": ".init_array",
+      "type": "INIT_ARRAY",
+      "address": 135120,
+      "offset": 131024,
+      "size": 8,
+      "flags": "WA",
+      "entropy": 1.061,
+      "wx": false
+    },
+    {
+      "index": 22,
+      "name": ".fini_array",
+      "type": "FINI_ARRAY",
+      "address": 135128,
+      "offset": 131032,
+      "size": 8,
+      "flags": "WA",
+      "entropy": 1.061,
+      "wx": false
+    },
+    {
+      "index": 23,
+      "name": ".data.rel.ro",
+      "type": "PROGBITS",
+      "address": 135136,
+      "offset": 131040,
+      "size": 2680,
+      "flags": "WA",
+      "entropy": 1.793,
+      "wx": false
+    },
+    {
+      "index": 24,
+      "name": ".dynamic",
+      "type": "DYNAMIC",
+      "address": 137816,
+      "offset": 133720,
+      "size": 512,
+      "flags": "WA",
+      "entropy": 1.589,
+      "wx": false
+    },
+    {
+      "index": 25,
+      "name": ".got",
+      "type": "PROGBITS",
+      "address": 138328,
+      "offset": 134232,
+      "size": 928,
+      "flags": "WA",
+      "entropy": 1.657,
+      "wx": false
+    },
+    {
+      "index": 26,
+      "name": ".data",
+      "type": "PROGBITS",
+      "address": 139264,
+      "offset": 135168,
+      "size": 632,
+      "flags": "WA",
+      "entropy": 1.231,
+      "wx": false
+    },
+    {
+      "index": 27,
+      "name": ".bss",
+      "type": "NOBITS",
+      "address": 139904,
+      "offset": 135800,
+      "size": 4800,
+      "flags": "WA",
+      "entropy": null,
+      "wx": false
+    },
+    {
+      "index": 28,
+      "name": ".gnu_debugaltlink",
+      "type": "PROGBITS",
+      "address": 0,
+      "offset": 135800,
+      "size": 73,
+      "flags": "",
+      "entropy": 5.09,
+      "wx": false
+    },
+    {
+      "index": 29,
+      "name": ".gnu_debuglink",
+      "type": "PROGBITS",
+      "address": 0,
+      "offset": 135876,
+      "size": 52,
+      "flags": "",
+      "entropy": 4.258,
+      "wx": false
+    },
+    {
+      "index": 30,
+      "name": ".shstrtab",
+      "type": "STRTAB",
+      "address": 0,
+      "offset": 135928,
+      "size": 303,
+      "flags": "",
+      "entropy": 4.303,
+      "wx": false
+    }
+  ],
+  "segments": [
+    {
+      "type": "PT_PHDR",
+      "offset": 64,
+      "vaddr": 64,
+      "file_size": 728,
+      "mem_size": 728,
+      "flags": "R",
+      "wx": false
+    },
+    {
+      "type": "PT_INTERP",
+      "offset": 792,
+      "vaddr": 792,
+      "file_size": 28,
+      "mem_size": 28,
+      "flags": "R",
+      "wx": false
+    },
+    {
+      "type": "PT_LOAD",
+      "offset": 0,
+      "vaddr": 0,
+      "file_size": 13400,
+      "mem_size": 13400,
+      "flags": "R",
+      "wx": false
+    },
+    {
+      "type": "PT_LOAD",
+      "offset": 16384,
+      "vaddr": 16384,
+      "file_size": 77969,
+      "mem_size": 77969,
+      "flags": "RX",
+      "wx": false
+    },
+    {
+      "type": "PT_LOAD",
+      "offset": 98304,
+      "vaddr": 98304,
+      "file_size": 29784,
+      "mem_size": 29784,
+      "flags": "R",
+      "wx": false
+    },
+    {
+      "type": "PT_LOAD",
+      "offset": 131024,
+      "vaddr": 135120,
+      "file_size": 4776,
+      "mem_size": 9584,
+      "flags": "RW",
+      "wx": false
+    },
+    {
+      "type": "PT_DYNAMIC",
+      "offset": 133720,
+      "vaddr": 137816,
+      "file_size": 512,
+      "mem_size": 512,
+      "flags": "RW",
+      "wx": false
+    },
+    {
+      "type": "PT_NOTE",
+      "offset": 824,
+      "vaddr": 824,
+      "file_size": 48,
+      "mem_size": 48,
+      "flags": "R",
+      "wx": false
+    },
+    {
+      "type": "PT_NOTE",
+      "offset": 872,
+      "vaddr": 872,
+      "file_size": 68,
+      "mem_size": 68,
+      "flags": "R",
+      "wx": false
+    },
+    {
+      "type": "PT_GNU_PROPERTY",
+      "offset": 824,
+      "vaddr": 824,
+      "file_size": 48,
+      "mem_size": 48,
+      "flags": "R",
+      "wx": false
+    },
+    {
+      "type": "PT_GNU_EH_FRAME",
+      "offset": 118220,
+      "vaddr": 118220,
+      "file_size": 1388,
+      "mem_size": 1388,
+      "flags": "R",
+      "wx": false
+    },
+    {
+      "type": "PT_GNU_STACK",
+      "offset": 0,
+      "vaddr": 0,
+      "file_size": 0,
+      "mem_size": 0,
+      "flags": "RW",
+      "wx": false
+    },
+    {
+      "type": "PT_GNU_RELRO",
+      "offset": 131024,
+      "vaddr": 135120,
+      "file_size": 4144,
+      "mem_size": 4144,
+      "flags": "R",
+      "wx": false
+    }
+  ],
+  "imports": [
+    {
+      "library": "",
+      "name": "__ctype_toupper_loc"
+    },
+    {
+      "library": "",
+      "name": "getenv"
+    },
+    {
+      "library": "",
+      "name": "__progname"
+    },
+    {
+      "library": "",
+      "name": "sigprocmask"
+    },
+    {
+      "library": "",
+      "name": "__snprintf_chk"
+    },
+    {
+      "library": "",
+      "name": "raise"
+    },
+    {
+      "library": "",
+      "name": "__libc_start_main"
+    },
+    {
+      "library": "",
+      "name": "abort"
+    },
+    {
+      "library": "",
+      "name": "__errno_location"
+    },
+    {
+      "library": "",
+      "name": "strncmp"
+    },
+    {
+      "library": "",
+      "name": "_ITM_deregisterTMCloneTable"
+    },
+    {
+      "library": "",
+      "name": "stdout"
+    },
+    {
+      "library": "",
+      "name": "localtime_r"
+    },
+    {
+      "library": "",
+      "name": "_exit"
+    },
+    {
+      "library": "",
+      "name": "strcpy"
+    },
+    {
+      "library": "",
+      "name": "__mbstowcs_chk"
+    },
+    {
+      "library": "",
+      "name": "__fpending"
+    },
+    {
+      "library": "",
+      "name": "isatty"
+    },
+    {
+      "library": "",
+      "name": "sigaction"
+    },
+    {
+      "library": "",
+      "name": "iswcntrl"
+    },
+    {
+      "library": "",
+      "name": "wcswidth"
+    },
+    {
+      "library": "",
+      "name": "localeconv"
+    },
+    {
+      "library": "",
+      "name": "mbstowcs"
+    },
+    {
+      "library": "",
+      "name": "readlink"
+    },
+    {
+      "library": "",
+      "name": "clock_gettime"
+    },
+    {
+      "library": "",
+      "name": "setenv"
+    },
+    {
+      "library": "",
+      "name": "textdomain"
+    },
+    {
+      "library": "",
+      "name": "fclose"
+    },
+    {
+      "library": "",
+      "name": "optind"
+    },
+    {
+      "library": "",
+      "name": "opendir"
+    },
+    {
+      "library": "",
+      "name": "getpwuid"
+    },
+    {
+      "library": "",
+      "name": "bindtextdomain"
+    },
+    {
+      "library": "",
+      "name": "dcgettext"
+    },
+    {
+      "library": "",
+      "name": "__ctype_get_mb_cur_max"
+    },
+    {
+      "library": "",
+      "name": "strlen"
+    },
+    {
+      "library": "",
+      "name": "__stack_chk_fail"
+    },
+    {
+      "library": "",
+      "name": "getopt_long"
+    },
+    {
+      "library": "",
+      "name": "mbrtowc"
+    },
+    {
+      "library": "",
+      "name": "freecon"
+    },
+    {
+      "library": "",
+      "name": "strchr"
+    },
+    {
+      "library": "",
+      "name": "getgrgid"
+    },
+    {
+      "library": "",
+      "name": "snprintf"
+    },
+    {
+      "library": "",
+      "name": "__overflow"
+    },
+    {
+      "library": "",
+      "name": "strrchr"
+    },
+    {
+      "library": "",
+      "name": "gmtime_r"
+    },
+    {
+      "library": "",
+      "name": "lseek"
+    },
+    {
+      "library": "",
+      "name": "__assert_fail"
+    },
+    {
+      "library": "",
+      "name": "fnmatch"
+    },
+    {
+      "library": "",
+      "name": "memset"
+    },
+    {
+      "library": "",
+      "name": "ioctl"
+    },
+    {
+      "library": "",
+      "name": "getcwd"
+    },
+    {
+      "library": "",
+      "name": "closedir"
+    },
+    {
+      "library": "",
+      "name": "lstat"
+    },
+    {
+      "library": "",
+      "name": "memcmp"
+    },
+    {
+      "library": "",
+      "name": "_setjmp"
+    },
+    {
+      "library": "",
+      "name": "fputs_unlocked"
+    },
+    {
+      "library": "",
+      "name": "calloc"
+    },
+    {
+      "library": "",
+      "name": "strcmp"
+    },
+    {
+      "library": "",
+      "name": "signal"
+    },
+    {
+      "library": "",
+      "name": "dirfd"
+    },
+    {
+      "library": "",
+      "name": "fputc_unlocked"
+    },
+    {
+      "library": "",
+      "name": "optarg"
+    },
+    {
+      "library": "",
+      "name": "__memcpy_chk"
+    },
+    {
+      "library": "",
+      "name": "sigemptyset"
+    },
+    {
+      "library": "",
+      "name": "__gmon_start__"
+    },
+    {
+      "library": "",
+      "name": "memcpy"
+    },
+    {
+      "library": "",
+      "name": "program_invocation_name"
+    },
+    {
+      "library": "",
+      "name": "tzset"
+    },
+    {
+      "library": "",
+      "name": "fileno"
+    },
+    {
+      "library": "",
+      "name": "tcgetpgrp"
+    },
+    {
+      "library": "",
+      "name": "readdir"
+    },
+    {
+      "library": "",
+      "name": "wcwidth"
+    },
+    {
+      "library": "",
+      "name": "fflush"
+    },
+    {
+      "library": "",
+      "name": "nl_langinfo"
+    },
+    {
+      "library": "",
+      "name": "strcoll"
+    },
+    {
+      "library": "",
+      "name": "mktime"
+    },
+    {
+      "library": "",
+      "name": "__freading"
+    },
+    {
+      "library": "",
+      "name": "fwrite_unlocked"
+    },
+    {
+      "library": "",
+      "name": "realloc"
+    },
+    {
+      "library": "",
+      "name": "stpncpy"
+    },
+    {
+      "library": "",
+      "name": "setlocale"
+    },
+    {
+      "library": "",
+      "name": "__printf_chk"
+    },
+    {
+      "library": "",
+      "name": "statx"
+    },
+    {
+      "library": "",
+      "name": "timegm"
+    },
+    {
+      "library": "",
+      "name": "strftime"
+    },
+    {
+      "library": "",
+      "name": "mempcpy"
+    },
+    {
+      "library": "",
+      "name": "memmove"
+    },
+    {
+      "library": "",
+      "name": "error"
+    },
+    {
+      "library": "",
+      "name": "__progname_full"
+    },
+    {
+      "library": "",
+      "name": "fseeko"
+    },
+    {
+      "library": "",
+      "name": "strtoumax"
+    },
+    {
+      "library": "",
+      "name": "unsetenv"
+    },
+    {
+      "library": "",
+      "name": "__cxa_atexit"
+    },
+    {
+      "library": "",
+      "name": "wcstombs"
+    },
+    {
+      "library": "",
+      "name": "getxattr"
+    },
+    {
+      "library": "",
+      "name": "gethostname"
+    },
+    {
+      "library": "",
+      "name": "sigismember"
+    },
+    {
+      "library": "",
+      "name": "exit"
+    },
+    {
+      "library": "",
+      "name": "fwrite"
+    },
+    {
+      "library": "",
+      "name": "__fprintf_chk"
+    },
+    {
+      "library": "",
+      "name": "_ITM_registerTMCloneTable"
+    },
+    {
+      "library": "",
+      "name": "getfilecon"
+    },
+    {
+      "library": "",
+      "name": "fflush_unlocked"
+    },
+    {
+      "library": "",
+      "name": "mbsinit"
+    },
+    {
+      "library": "",
+      "name": "lgetfilecon"
+    },
+    {
+      "library": "",
+      "name": "program_invocation_short_name"
+    },
+    {
+      "library": "",
+      "name": "iswprint"
+    },
+    {
+      "library": "",
+      "name": "sigaddset"
+    },
+    {
+      "library": "",
+      "name": "__ctype_tolower_loc"
+    },
+    {
+      "library": "",
+      "name": "__ctype_b_loc"
+    },
+    {
+      "library": "",
+      "name": "stderr"
+    },
+    {
+      "library": "",
+      "name": "__sprintf_chk"
+    },
+    {
+      "library": "",
+      "name": "__cxa_finalize"
+    },
+    {
+      "library": "",
+      "name": "free"
+    },
+    {
+      "library": "",
+      "name": "malloc"
+    }
+  ],
+  "exports": [
+    "obstack_alloc_failed_handler",
+    "_obstack_newchunk",
+    "_obstack_begin_1",
+    "_obstack_allocated_p",
+    "_obstack_begin",
+    "_obstack_memory_used",
+    "_obstack_free"
+  ],
+  "needed_libraries": [
+    "libselinux.so.1",
+    "libc.so.6"
+  ],
+  "risk": {
+    "anti_debug": [
+      "clock_gettime"
+    ],
+    "network": [
+      "gethostname"
+    ]
+  },
+  "compiler_hints": [
+    "Interpreter: /lib64/ld-linux-x86-64.so.2",
+    "glibc dynamic linking"
+  ],
+  "signatures": [],
+  "strings": {
+    "min_length": 6,
+    "total": 815,
+    "truncated": false,
+    "shown": [
+      {
+        "offset": 792,
+        "encoding": "ascii",
+        "value": "/lib64/ld-linux-x86-64.so.2"
+      },
+      {
+        "offset": 3977,
+        "encoding": "ascii",
+        "value": "__cxa_finalize"
+      },
+      {
+        "offset": 3992,
+        "encoding": "ascii",
+        "value": "__libc_start_main"
+      },
+      {
+        "offset": 4010,
+        "encoding": "ascii",
+        "value": "__cxa_atexit"
+      },
+      {
+        "offset": 4023,
+        "encoding": "ascii",
+        "value": "obstack_alloc_failed_handler"
+      },
+      {
+        "offset": 4052,
+        "encoding": "ascii",
+        "value": "stdout"
+      },
+      {
+        "offset": 4059,
+        "encoding": "ascii",
+        "value": "__overflow"
+      },
+      {
+        "offset": 4070,
+        "encoding": "ascii",
+        "value": "fputs_unlocked"
+      },
+      {
+        "offset": 4085,
+        "encoding": "ascii",
+        "value": "__printf_chk"
+      },
+      {
+        "offset": 4104,
+        "encoding": "ascii",
+        "value": "malloc"
+      },
+      {
+        "offset": 4117,
+        "encoding": "ascii",
+        "value": "__stack_chk_fail"
+      },
+      {
+        "offset": 4134,
+        "encoding": "ascii",
+        "value": "nl_langinfo"
+      },
+      {
+        "offset": 4146,
+        "encoding": "ascii",
+        "value": "strchr"
+      },
+      {
+        "offset": 4153,
+        "encoding": "ascii",
+        "value": "__ctype_b_loc"
+      },
+      {
+        "offset": 4167,
+        "encoding": "ascii",
+        "value": "strlen"
+      },
+      {
+        "offset": 4174,
+        "encoding": "ascii",
+        "value": "__ctype_get_mb_cur_max"
+      },
+      {
+        "offset": 4197,
+        "encoding": "ascii",
+        "value": "mempcpy"
+      },
+      {
+        "offset": 4205,
+        "encoding": "ascii",
+        "value": "mbstowcs"
+      },
+      {
+        "offset": 4214,
+        "encoding": "ascii",
+        "value": "__mbstowcs_chk"
+      },
+      {
+        "offset": 4229,
+        "encoding": "ascii",
+        "value": "iswprint"
+      },
+      {
+        "offset": 4238,
+        "encoding": "ascii",
+        "value": "wcswidth"
+      },
+      {
+        "offset": 4247,
+        "encoding": "ascii",
+        "value": "wcstombs"
+      },
+      {
+        "offset": 4256,
+        "encoding": "ascii",
+        "value": "wcwidth"
+      },
+      {
+        "offset": 4264,
+        "encoding": "ascii",
+        "value": "__snprintf_chk"
+      },
+      {
+        "offset": 4279,
+        "encoding": "ascii",
+        "value": "snprintf"
+      },
+      {
+        "offset": 4288,
+        "encoding": "ascii",
+        "value": "sigismember"
+      },
+      {
+        "offset": 4300,
+        "encoding": "ascii",
+        "value": "signal"
+      },
+      {
+        "offset": 4307,
+        "encoding": "ascii",
+        "value": "sigemptyset"
+      },
+      {
+        "offset": 4319,
+        "encoding": "ascii",
+        "value": "sigaction"
+      },
+      {
+        "offset": 4329,
+        "encoding": "ascii",
+        "value": "sigaddset"
+      },
+      {
+        "offset": 4339,
+        "encoding": "ascii",
+        "value": "strcmp"
+      },
+      {
+        "offset": 4346,
+        "encoding": "ascii",
+        "value": "strncmp"
+      },
+      {
+        "offset": 4354,
+        "encoding": "ascii",
+        "value": "dcgettext"
+      },
+      {
+        "offset": 4364,
+        "encoding": "ascii",
+        "value": "stderr"
+      },
+      {
+        "offset": 4371,
+        "encoding": "ascii",
+        "value": "__fprintf_chk"
+      },
+      {
+        "offset": 4385,
+        "encoding": "ascii",
+        "value": "setlocale"
+      },
+      {
+        "offset": 4395,
+        "encoding": "ascii",
+        "value": "getenv"
+      },
+      {
+        "offset": 4402,
+        "encoding": "ascii",
+        "value": "strrchr"
+      },
+      {
+        "offset": 4416,
+        "encoding": "ascii",
+        "value": "__errno_location"
+      },
+      {
+        "offset": 4433,
+        "encoding": "ascii",
+        "value": "strcoll"
+      },
+      {
+        "offset": 4441,
+        "encoding": "ascii",
+        "value": "memcpy"
+      },
+      {
+        "offset": 4448,
+        "encoding": "ascii",
+        "value": "__fpending"
+      },
+      {
+        "offset": 4459,
+        "encoding": "ascii",
+        "value": "fileno"
+      },
+      {
+        "offset": 4466,
+        "encoding": "ascii",
+        "value": "__freading"
+      },
+      {
+        "offset": 4477,
+        "encoding": "ascii",
+        "value": "fflush"
+      },
+      {
+        "offset": 4484,
+        "encoding": "ascii",
+        "value": "fclose"
+      },
+      {
+        "offset": 4497,
+        "encoding": "ascii",
+        "value": "fseeko"
+      },
+      {
+        "offset": 4510,
+        "encoding": "ascii",
+        "value": "fputc_unlocked"
+      },
+      {
+        "offset": 4525,
+        "encoding": "ascii",
+        "value": "fwrite_unlocked"
+      },
+      {
+        "offset": 4541,
+        "encoding": "ascii",
+        "value": "tcgetpgrp"
+      },
+      {
+        "offset": 4551,
+        "encoding": "ascii",
+        "value": "fflush_unlocked"
+      },
+      {
+        "offset": 4567,
+        "encoding": "ascii",
+        "value": "sigprocmask"
+      },
+      {
+        "offset": 4585,
+        "encoding": "ascii",
+        "value": "readlink"
+      },
+      {
+        "offset": 4594,
+        "encoding": "ascii",
+        "value": "realloc"
+      },
+      {
+        "offset": 4602,
+        "encoding": "ascii",
+        "value": "__memcpy_chk"
+      },
+      {
+        "offset": 4615,
+        "encoding": "ascii",
+        "value": "calloc"
+      },
+      {
+        "offset": 4622,
+        "encoding": "ascii",
+        "value": "localeconv"
+      },
+      {
+        "offset": 4633,
+        "encoding": "ascii",
+        "value": "__sprintf_chk"
+      },
+      {
+        "offset": 4647,
+        "encoding": "ascii",
+        "value": "memmove"
+      },
+      {
+        "offset": 4655,
+        "encoding": "ascii",
+        "value": "_setjmp"
+      },
+      {
+        "offset": 4663,
+        "encoding": "ascii",
+        "value": "__assert_fail"
+      },
+      {
+        "offset": 4677,
+        "encoding": "ascii",
+        "value": "getpwuid"
+      },
+      {
+        "offset": 4686,
+        "encoding": "ascii",
+        "value": "strcpy"
+      },
+      {
+        "offset": 4693,
+        "encoding": "ascii",
+        "value": "getgrgid"
+      },
+      {
+        "offset": 4702,
+        "encoding": "ascii",
+        "value": "stpncpy"
+      },
+      {
+        "offset": 4710,
+        "encoding": "ascii",
+        "value": "getxattr"
+      },
+      {
+        "offset": 4719,
+        "encoding": "ascii",
+        "value": "_obstack_begin"
+      },
+      {
+        "offset": 4734,
+        "encoding": "ascii",
+        "value": "_obstack_begin_1"
+      },
+      {
+        "offset": 4751,
+        "encoding": "ascii",
+        "value": "_obstack_newchunk"
+      },
+      {
+        "offset": 4769,
+        "encoding": "ascii",
+        "value": "_obstack_allocated_p"
+      },
+      {
+        "offset": 4790,
+        "encoding": "ascii",
+        "value": "_obstack_free"
+      },
+      {
+        "offset": 4804,
+        "encoding": "ascii",
+        "value": "_obstack_memory_used"
+      },
+      {
+        "offset": 4825,
+        "encoding": "ascii",
+        "value": "unsetenv"
+      },
+      {
+        "offset": 4840,
+        "encoding": "ascii",
+        "value": "localtime_r"
+      },
+      {
+        "offset": 4852,
+        "encoding": "ascii",
+        "value": "gmtime_r"
+      },
+      {
+        "offset": 4861,
+        "encoding": "ascii",
+        "value": "memset"
+      },
+      {
+        "offset": 4868,
+        "encoding": "ascii",
+        "value": "clock_gettime"
+      },
+      {
+        "offset": 4882,
+        "encoding": "ascii",
+        "value": "opendir"
+      },
+      {
+        "offset": 4896,
+        "encoding": "ascii",
+        "value": "closedir"
+      },
+      {
+        "offset": 4905,
+        "encoding": "ascii",
+        "value": "readdir"
+      },
+      {
+        "offset": 4913,
+        "encoding": "ascii",
+        "value": "fnmatch"
+      },
+      {
+        "offset": 4921,
+        "encoding": "ascii",
+        "value": "program_invocation_name"
+      },
+      {
+        "offset": 4945,
+        "encoding": "ascii",
+        "value": "__progname_full"
+      },
+      {
+        "offset": 4961,
+        "encoding": "ascii",
+        "value": "bindtextdomain"
+      },
+      {
+        "offset": 4976,
+        "encoding": "ascii",
+        "value": "isatty"
+      },
+      {
+        "offset": 4989,
+        "encoding": "ascii",
+        "value": "getopt_long"
+      },
+      {
+        "offset": 5001,
+        "encoding": "ascii",
+        "value": "optind"
+      },
+      {
+        "offset": 5008,
+        "encoding": "ascii",
+        "value": "optarg"
+      },
+      {
+        "offset": 5015,
+        "encoding": "ascii",
+        "value": "program_invocation_short_name"
+      },
+      {
+        "offset": 5045,
+        "encoding": "ascii",
+        "value": "__progname"
+      },
+      {
+        "offset": 5056,
+        "encoding": "ascii",
+        "value": "gethostname"
+      },
+      {
+        "offset": 5068,
+        "encoding": "ascii",
+        "value": "fwrite"
+      },
+      {
+        "offset": 5075,
+        "encoding": "ascii",
+        "value": "getcwd"
+      },
+      {
+        "offset": 5088,
+        "encoding": "ascii",
+        "value": "mbsinit"
+      },
+      {
+        "offset": 5096,
+        "encoding": "ascii",
+        "value": "mbrtowc"
+      },
+      {
+        "offset": 5104,
+        "encoding": "ascii",
+        "value": "iswcntrl"
+      },
+      {
+        "offset": 5113,
+        "encoding": "ascii",
+        "value": "memcmp"
+      },
+      {
+        "offset": 5120,
+        "encoding": "ascii",
+        "value": "strtoumax"
+      },
+      {
+        "offset": 5130,
+        "encoding": "ascii",
+        "value": "__ctype_toupper_loc"
+      },
+      {
+        "offset": 5150,
+        "encoding": "ascii",
+        "value": "strftime"
+      }
+    ]
+  },
+  "indicators": {
+    "urls": [
+      "https://wiki.xiph.org/MIME_Types_and_File_Extensions",
+      "https://www.gnu.org/software/coreutils/",
+      "https://translationproject.org/team/",
+      "https://gnu.org/licenses/gpl.html"
+    ],
+    "ip_addresses": [],
+    "emails": [],
+    "windows_paths": [],
+    "unix_paths": [
+      "/lib64/ld-linux-x86-64.so.2",
+      "/usr/share/locale",
+      "/usr/lib/debug/.dwz/x86_64-linux-gnu/coreutils.debug"
+    ],
+    "registry_keys": [],
+    "flags": []
+  },
+  "overlay": null,
+  "stripped": true,
+  "has_section_headers": true,
+  "exec_stack": false,
+  "entry_section": null,
+  "entry_section_flags": null,
+  "warnings": [],
+  "verdict": {
+    "label": "stripped",
+    "score": 0,
+    "summary": "ELF 64-bit x86-64 looks like a normal executable with symbols stripped.",
+    "reasons": [
+      {
+        "level": "info",
+        "text": "No symbol table (.symtab): stripped, as most release builds are"
+      },
+      {
+        "level": "info",
+        "text": "No packer markers, no writable+executable sections, no high-entropy code, no suspicious API combinations"
+      }
+    ],
+    "note": "Heuristic triage from static structure only. It is not a malware verdict."
+  }
+}
