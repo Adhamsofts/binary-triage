@@ -1,0 +1,378 @@
+{
+  "tool": {
+    "name": "binary-triage",
+    "version": "0.1.0"
+  },
+  "file": {
+    "path": "/tmp/samples/injector.exe",
+    "name": "injector.exe",
+    "size": 7168,
+    "sha256": "ef152f49f087b9ebbb7d29829827fc3a7a2256bc807a9f7d503a883f9787467b",
+    "md5": "c17fe766a9a695b832f200e647d9baf5"
+  },
+  "format": "PE",
+  "header": {
+    "format": "PE",
+    "class": "PE32 (32-bit)",
+    "endianness": "little",
+    "machine": "x86",
+    "type": "EXE",
+    "os_abi": "Windows",
+    "subsystem": "Windows console",
+    "entry_point": 4096,
+    "image_base": 4194304,
+    "timestamp": "2023-11-14 22:13:20 UTC",
+    "linker_version": "14.0"
+  },
+  "sections": [
+    {
+      "index": 0,
+      "name": ".text",
+      "type": "CODE",
+      "address": 4096,
+      "virtual_size": 101,
+      "offset": 1024,
+      "size": 512,
+      "flags": "RWX",
+      "entropy": 0.732,
+      "wx": true
+    },
+    {
+      "index": 1,
+      "name": ".rdata",
+      "type": "DATA",
+      "address": 8192,
+      "virtual_size": 533,
+      "offset": 1536,
+      "size": 1024,
+      "flags": "R",
+      "entropy": 2.883,
+      "wx": false
+    },
+    {
+      "index": 2,
+      "name": ".data",
+      "type": "DATA",
+      "address": 12288,
+      "virtual_size": 32,
+      "offset": 2560,
+      "size": 512,
+      "flags": "RW",
+      "entropy": 0.431,
+      "wx": false
+    }
+  ],
+  "segments": [],
+  "imports": [
+    {
+      "library": "KERNEL32.dll",
+      "name": "OpenProcess"
+    },
+    {
+      "library": "KERNEL32.dll",
+      "name": "VirtualAllocEx"
+    },
+    {
+      "library": "KERNEL32.dll",
+      "name": "WriteProcessMemory"
+    },
+    {
+      "library": "KERNEL32.dll",
+      "name": "CreateRemoteThread"
+    },
+    {
+      "library": "KERNEL32.dll",
+      "name": "LoadLibraryA"
+    },
+    {
+      "library": "KERNEL32.dll",
+      "name": "GetProcAddress"
+    },
+    {
+      "library": "KERNEL32.dll",
+      "name": "IsDebuggerPresent"
+    },
+    {
+      "library": "KERNEL32.dll",
+      "name": "ExitProcess"
+    },
+    {
+      "library": "WS2_32.dll",
+      "name": "WSAStartup"
+    },
+    {
+      "library": "WS2_32.dll",
+      "name": "socket"
+    },
+    {
+      "library": "WS2_32.dll",
+      "name": "connect"
+    },
+    {
+      "library": "WS2_32.dll",
+      "name": "send"
+    },
+    {
+      "library": "WS2_32.dll",
+      "name": "recv"
+    },
+    {
+      "library": "ADVAPI32.dll",
+      "name": "RegSetValueExA"
+    },
+    {
+      "library": "ADVAPI32.dll",
+      "name": "CryptEncrypt"
+    }
+  ],
+  "exports": [],
+  "needed_libraries": [
+    "ADVAPI32.dll",
+    "KERNEL32.dll",
+    "WS2_32.dll"
+  ],
+  "risk": {
+    "registry": [
+      "RegSetValueExA"
+    ],
+    "anti_debug": [
+      "IsDebuggerPresent"
+    ],
+    "network": [
+      "WSAStartup",
+      "connect",
+      "recv",
+      "send",
+      "socket"
+    ],
+    "process_memory": [
+      "CreateRemoteThread",
+      "GetProcAddress",
+      "LoadLibraryA",
+      "OpenProcess",
+      "VirtualAllocEx",
+      "WriteProcessMemory"
+    ],
+    "crypto": [
+      "CryptEncrypt"
+    ]
+  },
+  "compiler_hints": [
+    "Linker version 14.0",
+    "no debug directory"
+  ],
+  "signatures": [],
+  "strings": {
+    "min_length": 6,
+    "total": 29,
+    "truncated": false,
+    "shown": [
+      {
+        "offset": 416,
+        "encoding": "ascii",
+        "value": ".rdata"
+      },
+      {
+        "offset": 455,
+        "encoding": "ascii",
+        "value": "@.data"
+      },
+      {
+        "offset": 1654,
+        "encoding": "ascii",
+        "value": "OpenProcess"
+      },
+      {
+        "offset": 1668,
+        "encoding": "ascii",
+        "value": "VirtualAllocEx"
+      },
+      {
+        "offset": 1686,
+        "encoding": "ascii",
+        "value": "WriteProcessMemory"
+      },
+      {
+        "offset": 1708,
+        "encoding": "ascii",
+        "value": "CreateRemoteThread"
+      },
+      {
+        "offset": 1730,
+        "encoding": "ascii",
+        "value": "LoadLibraryA"
+      },
+      {
+        "offset": 1746,
+        "encoding": "ascii",
+        "value": "GetProcAddress"
+      },
+      {
+        "offset": 1764,
+        "encoding": "ascii",
+        "value": "IsDebuggerPresent"
+      },
+      {
+        "offset": 1784,
+        "encoding": "ascii",
+        "value": "ExitProcess"
+      },
+      {
+        "offset": 1796,
+        "encoding": "ascii",
+        "value": "KERNEL32.dll"
+      },
+      {
+        "offset": 1835,
+        "encoding": "ascii",
+        "value": "WSAStartup"
+      },
+      {
+        "offset": 1848,
+        "encoding": "ascii",
+        "value": "socket"
+      },
+      {
+        "offset": 1858,
+        "encoding": "ascii",
+        "value": "connect"
+      },
+      {
+        "offset": 1882,
+        "encoding": "ascii",
+        "value": "WS2_32.dll"
+      },
+      {
+        "offset": 1907,
+        "encoding": "ascii",
+        "value": "RegSetValueExA"
+      },
+      {
+        "offset": 1924,
+        "encoding": "ascii",
+        "value": "CryptEncrypt"
+      },
+      {
+        "offset": 1938,
+        "encoding": "ascii",
+        "value": "ADVAPI32.dll"
+      },
+      {
+        "offset": 1951,
+        "encoding": "ascii",
+        "value": "http://updates.example.test/gate.php"
+      },
+      {
+        "offset": 1988,
+        "encoding": "ascii",
+        "value": "3.0.113.50"
+      },
+      {
+        "offset": 1999,
+        "encoding": "ascii",
+        "value": "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run"
+      },
+      {
+        "offset": 2045,
+        "encoding": "ascii",
+        "value": "C:\\Users\\Public\\svc.exe"
+      },
+      {
+        "offset": 2560,
+        "encoding": "ascii",
+        "value": "datadatadatadatadatadatadatadata"
+      },
+      {
+        "offset": 3357,
+        "encoding": "ascii",
+        "value": ")dCA2)"
+      },
+      {
+        "offset": 4764,
+        "encoding": "ascii",
+        "value": "?hOYV8"
+      },
+      {
+        "offset": 5311,
+        "encoding": "ascii",
+        "value": "~4u'N8MfT]@ ]~"
+      },
+      {
+        "offset": 5828,
+        "encoding": "ascii",
+        "value": "XLH&}t"
+      },
+      {
+        "offset": 5957,
+        "encoding": "ascii",
+        "value": "%\"fq{I\"r"
+      },
+      {
+        "offset": 6569,
+        "encoding": "ascii",
+        "value": "=l9N8x"
+      }
+    ]
+  },
+  "indicators": {
+    "urls": [
+      "http://updates.example.test/gate.php"
+    ],
+    "ip_addresses": [
+      "3.0.113.50"
+    ],
+    "emails": [],
+    "windows_paths": [
+      "C:\\Users\\Public\\svc.exe"
+    ],
+    "unix_paths": [],
+    "registry_keys": [
+      "SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run"
+    ],
+    "flags": [
+      "autostart"
+    ]
+  },
+  "overlay": {
+    "offset": 3072,
+    "size": 4096,
+    "entropy": 7.949,
+    "magic": null,
+    "is_signature": false,
+    "preview_hex": "7ef0bb673f7316be40b8e0c8039fd0da"
+  },
+  "stripped": false,
+  "has_section_headers": true,
+  "exec_stack": false,
+  "entry_section": ".text",
+  "entry_section_flags": "RWX",
+  "warnings": [],
+  "verdict": {
+    "label": "suspicious",
+    "score": 9,
+    "summary": "PE PE32 (32-bit) x86 has structure or capabilities that need a closer look.",
+    "reasons": [
+      {
+        "level": "warn",
+        "text": "Writable and executable section(s): .text"
+      },
+      {
+        "level": "warn",
+        "text": "Imports allocate memory in another process, write to it and start execution there (classic injection pattern)"
+      },
+      {
+        "level": "warn",
+        "text": "Combines process/memory manipulation, network and crypto APIs"
+      },
+      {
+        "level": "warn",
+        "text": "Contains an autostart registry key (Run, Winlogon or IFEO path)"
+      },
+      {
+        "level": "warn",
+        "text": "4096 bytes of high-entropy trailing data (entropy 7.95): possible embedded payload"
+      }
+    ],
+    "note": "Heuristic triage from static structure only. It is not a malware verdict."
+  }
+}
