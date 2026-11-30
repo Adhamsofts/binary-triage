@@ -47,12 +47,16 @@ def main(argv=None):
         return 2
     if not args.quiet:
         sys.stdout.write(to_console(result, all_strings=args.all_strings))
-    if args.json:
-        with open(args.json, "w", encoding="utf-8") as fh:
-            fh.write(to_json(result) + "\n")
-    if args.markdown:
-        with open(args.markdown, "w", encoding="utf-8") as fh:
-            fh.write(to_markdown(result))
+    try:
+        if args.json:
+            with open(args.json, "w", encoding="utf-8") as fh:
+                fh.write(to_json(result) + "\n")
+        if args.markdown:
+            with open(args.markdown, "w", encoding="utf-8") as fh:
+                fh.write(to_markdown(result))
+    except OSError as exc:
+        sys.stderr.write("binary-triage: cannot write %s: %s\n" % (exc.filename, exc.strerror or exc))
+        return 2
     if args.fail_on and SEVERITY_ORDER[result["verdict"]["label"]] >= SEVERITY_ORDER[args.fail_on]:
         return 1
     return 0
